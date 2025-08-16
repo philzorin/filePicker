@@ -8,10 +8,10 @@ plugins {
 publishing {
     publications {
         jar(MavenPublication) {  // Changed from 'aar' to 'jar'
-            groupId 'com.github.philzorin'
-            artifactId 'toast'
+            groupId 'com.cebp.FilePicker'
+            artifactId 'filePicker'
             version '1.0.1'
-            artifact file("toast.jar")  // Replace toast.aar with toast.jar
+            artifact file("filePicker.jar")  // Replace toast.aar with toast.jar
             
             // Generate minimal POM with dependencies (if needed)
             pom.withXml {
